@@ -1,0 +1,5 @@
+{
+  "appId": "com.meet.helloapp",
+  "appName": "Hello App",
+  "webDir": "dist"
+}
